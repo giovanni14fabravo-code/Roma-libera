@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#e8622c"/>
+  <circle cx="256" cy="210" r="130" fill="#ffc94a"/>
+  <path d="M80 390V190Q180 150 290 170V230L360 240V290L432 300V390Z" fill="#f3ddb0"/>
+  <g fill="#7a3b22">
+    <path d="M110 260v-30a20 20 0 0 1 40 0v30zM175 255v-30a20 20 0 0 1 40 0v30zM240 260v-30a20 20 0 0 1 40 0v30z"/>
+    <path d="M110 370v-55a20 20 0 0 1 40 0v55zM175 370v-55a20 20 0 0 1 40 0v55zM240 370v-55a20 20 0 0 1 40 0v55zM305 370v-45a20 20 0 0 1 40 0v45zM370 370v-35a20 20 0 0 1 40 0v35z"/>
+  </g>
+  <rect y="390" width="512" height="122" fill="#2a1b3d"/>
+  <text x="256" y="475" font-family="sans-serif" font-size="76" font-weight="bold" text-anchor="middle" fill="#fff">ROMA</text>
+</svg>

@@ -2,6 +2,7 @@ extends Node
 
 const SAVE = "user://salvataggio.cfg"
 const PREFS = "user://skin.cfg"
+const Mappa = preload("res://mappa.gd")
 # nome, maglia, pelle, cappello (null = nessuno)
 const SKINS = [
 	["Classico", Color("1f4fbf"), Color("e0a880"), null],
@@ -132,10 +133,18 @@ func _pause() -> void:
 func _pause_menu(title: String) -> void:
 	_clear(title)
 	_add("RIPRENDI", _play)
+	_add("MAPPA", _map)
 	_add("SALVA", _save)
 	if FileAccess.file_exists(SAVE):
 		_add("CARICA", _load)
 	_add("MENU PRINCIPALE", _main_menu)
+
+func _map() -> void:
+	_clear("MAPPA")
+	var map := Mappa.new()
+	map.m = m
+	box.add_child(map)
+	_add("INDIETRO", _pause_menu.bind("PAUSA"))
 
 func _save() -> void:
 	var f := ConfigFile.new()

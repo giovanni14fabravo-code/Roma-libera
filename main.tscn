@@ -1,9 +1,10 @@
-[gd_scene load_steps=5 format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="Script" path="res://main.gd" id="1"]
 [ext_resource type="Script" path="res://vita.gd" id="2"]
 [ext_resource type="Script" path="res://extra.gd" id="3"]
 [ext_resource type="Script" path="res://menu.gd" id="4"]
+[ext_resource type="Script" path="res://missioni.gd" id="5"]
 
 [node name="Main" type="Node3D"]
 script = ExtResource("1")
@@ -16,3 +17,6 @@ script = ExtResource("3")
 
 [node name="Menu" type="Node" parent="."]
 script = ExtResource("4")
+
+[node name="Missioni" type="Node3D" parent="."]
+script = ExtResource("5")
